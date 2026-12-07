@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-07",
   "repo_count": 42,
-  "stars": 833,
+  "stars": 835,
   "forks": 166,
   "followers": 52,
-  "downloads": 13215,
+  "downloads": 13352,
   "products": [
     {
       "name": "geo-downloader",
@@ -12,13 +12,13 @@
       "color": "#66f5cc",
       "stars": 468,
       "forks": 77,
-      "downloads": 12384
+      "downloads": 12482
     },
     {
       "name": "cesium-mcp",
       "label": "Cesium MCP",
       "color": "#8eafff",
-      "stars": 154,
+      "stars": 155,
       "forks": 29,
       "downloads": 6
     },
@@ -36,15 +36,15 @@
       "color": "#c49bff",
       "stars": 64,
       "forks": 5,
-      "downloads": 65
+      "downloads": 70
     },
     {
       "name": "codex-launch-deck",
       "label": "Launch Deck",
       "color": "#fb8dc8",
-      "stars": 14,
+      "stars": 15,
       "forks": 1,
-      "downloads": 603
+      "downloads": 637
     },
     {
       "name": "geod-agent",
@@ -56,40 +56,8 @@
     }
   ],
   "calendar": {
-    "totalContributions": 1407,
+    "totalContributions": 1393,
     "weeks": [
-      {
-        "contributionDays": [
-          {
-            "date": "2025-11-30",
-            "contributionCount": 0
-          },
-          {
-            "date": "2025-12-01",
-            "contributionCount": 0
-          },
-          {
-            "date": "2025-12-02",
-            "contributionCount": 4
-          },
-          {
-            "date": "2025-12-03",
-            "contributionCount": 1
-          },
-          {
-            "date": "2025-12-04",
-            "contributionCount": 5
-          },
-          {
-            "date": "2025-12-05",
-            "contributionCount": 4
-          },
-          {
-            "date": "2025-12-06",
-            "contributionCount": 0
-          }
-        ]
-      },
       {
         "contributionDays": [
           {
@@ -1750,6 +1718,18 @@
           },
           {
             "date": "2026-12-05",
+            "contributionCount": 0
+          }
+        ]
+      },
+      {
+        "contributionDays": [
+          {
+            "date": "2026-12-06",
+            "contributionCount": 0
+          },
+          {
+            "date": "2026-12-07",
             "contributionCount": 0
           }
         ]
