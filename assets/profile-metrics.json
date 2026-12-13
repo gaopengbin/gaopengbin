@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "repo_count": 42,
-  "stars": 847,
-  "forks": 168,
+  "stars": 849,
+  "forks": 169,
   "followers": 53,
-  "downloads": 13651,
+  "downloads": 13705,
   "products": [
     {
       "name": "geo-downloader",
       "label": "GeoD",
       "color": "#66f5cc",
-      "stars": 474,
+      "stars": 475,
       "forks": 78,
-      "downloads": 12747
+      "downloads": 12796
     },
     {
       "name": "cesium-mcp",
@@ -26,8 +26,8 @@
       "name": "wechat-dialog-generator",
       "label": "WeChat Toolbox",
       "color": "#ffb879",
-      "stars": 96,
-      "forks": 32,
+      "stars": 97,
+      "forks": 33,
       "downloads": 0
     },
     {
@@ -44,7 +44,7 @@
       "color": "#fb8dc8",
       "stars": 15,
       "forks": 1,
-      "downloads": 662
+      "downloads": 667
     },
     {
       "name": "geod-agent",
@@ -58,38 +58,6 @@
   "calendar": {
     "totalContributions": 1397,
     "weeks": [
-      {
-        "contributionDays": [
-          {
-            "date": "2025-12-07",
-            "contributionCount": 0
-          },
-          {
-            "date": "2025-12-08",
-            "contributionCount": 0
-          },
-          {
-            "date": "2025-12-09",
-            "contributionCount": 0
-          },
-          {
-            "date": "2025-12-10",
-            "contributionCount": 0
-          },
-          {
-            "date": "2025-12-11",
-            "contributionCount": 0
-          },
-          {
-            "date": "2025-12-12",
-            "contributionCount": 0
-          },
-          {
-            "date": "2025-12-13",
-            "contributionCount": 0
-          }
-        ]
-      },
       {
         "contributionDays": [
           {
@@ -1750,6 +1718,14 @@
           },
           {
             "date": "2026-12-12",
+            "contributionCount": 0
+          }
+        ]
+      },
+      {
+        "contributionDays": [
+          {
+            "date": "2026-12-13",
             "contributionCount": 0
           }
         ]
