@@ -179,6 +179,6 @@
 
 `TypeScript` `React` `Vue` `Node.js` `Rust` `Tauri` `Python`
 
-欢迎产品反馈、开源协作，以及 AI 应用 / Agent / 全栈开发机会。
+欢迎反馈产品使用体验，也欢迎一起做开源项目。
 
-[邮件联系](mailto:1804287165@qq.com) · [简历 PDF](https://laogao.xyz/platform-api/public/resume/gaopengbin-ai-20260906.pdf) · 公众号 **老高 Vibe Coding** · 微信 `laogaovibecoding`
+[邮件联系](mailto:1804287165@qq.com) · 公众号 **老高 Vibe Coding** · 微信 `laogaovibecoding`
