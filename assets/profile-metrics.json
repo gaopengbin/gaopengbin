@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-21",
   "repo_count": 42,
-  "stars": 856,
-  "forks": 173,
+  "stars": 860,
+  "forks": 174,
   "followers": 54,
-  "downloads": 14084,
+  "downloads": 14153,
   "products": [
     {
       "name": "geo-downloader",
       "label": "GeoD",
       "color": "#66f5cc",
-      "stars": 478,
+      "stars": 480,
       "forks": 80,
-      "downloads": 13120
+      "downloads": 13185
     },
     {
       "name": "cesium-mcp",
@@ -26,8 +26,8 @@
       "name": "wechat-dialog-generator",
       "label": "WeChat Toolbox",
       "color": "#ffb879",
-      "stars": 99,
-      "forks": 34,
+      "stars": 101,
+      "forks": 35,
       "downloads": 0
     },
     {
@@ -44,7 +44,7 @@
       "color": "#fb8dc8",
       "stars": 15,
       "forks": 1,
-      "downloads": 704
+      "downloads": 708
     },
     {
       "name": "geod-agent",
@@ -56,40 +56,8 @@
     }
   ],
   "calendar": {
-    "totalContributions": 1397,
+    "totalContributions": 1400,
     "weeks": [
-      {
-        "contributionDays": [
-          {
-            "date": "2025-12-14",
-            "contributionCount": 0
-          },
-          {
-            "date": "2025-12-15",
-            "contributionCount": 0
-          },
-          {
-            "date": "2025-12-16",
-            "contributionCount": 0
-          },
-          {
-            "date": "2025-12-17",
-            "contributionCount": 0
-          },
-          {
-            "date": "2025-12-18",
-            "contributionCount": 0
-          },
-          {
-            "date": "2025-12-19",
-            "contributionCount": 0
-          },
-          {
-            "date": "2025-12-20",
-            "contributionCount": 1
-          }
-        ]
-      },
       {
         "contributionDays": [
           {
@@ -1750,6 +1718,18 @@
           },
           {
             "date": "2026-12-19",
+            "contributionCount": 4
+          }
+        ]
+      },
+      {
+        "contributionDays": [
+          {
+            "date": "2026-12-20",
+            "contributionCount": 0
+          },
+          {
+            "date": "2026-12-21",
             "contributionCount": 0
           }
         ]
