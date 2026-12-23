@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "repo_count": 42,
-  "stars": 863,
-  "forks": 174,
+  "stars": 866,
+  "forks": 175,
   "followers": 54,
-  "downloads": 14195,
+  "downloads": 14273,
   "products": [
     {
       "name": "geo-downloader",
       "label": "GeoD",
       "color": "#66f5cc",
-      "stars": 482,
-      "forks": 80,
-      "downloads": 13226
+      "stars": 483,
+      "forks": 81,
+      "downloads": 13299
     },
     {
       "name": "cesium-mcp",
@@ -26,7 +26,7 @@
       "name": "wechat-dialog-generator",
       "label": "WeChat Toolbox",
       "color": "#ffb879",
-      "stars": 102,
+      "stars": 103,
       "forks": 35,
       "downloads": 0
     },
@@ -34,9 +34,9 @@
       "name": "geod-global",
       "label": "GeoD Global",
       "color": "#c49bff",
-      "stars": 66,
+      "stars": 67,
       "forks": 6,
-      "downloads": 89
+      "downloads": 93
     },
     {
       "name": "codex-launch-deck",
@@ -44,7 +44,7 @@
       "color": "#fb8dc8",
       "stars": 15,
       "forks": 1,
-      "downloads": 708
+      "downloads": 709
     },
     {
       "name": "geod-agent",
@@ -1734,6 +1734,10 @@
           },
           {
             "date": "2026-12-22",
+            "contributionCount": 0
+          },
+          {
+            "date": "2026-12-23",
             "contributionCount": 0
           }
         ]
