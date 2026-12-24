@@ -1,24 +1,24 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "repo_count": 42,
-  "stars": 866,
+  "stars": 869,
   "forks": 175,
   "followers": 54,
-  "downloads": 14273,
+  "downloads": 14338,
   "products": [
     {
       "name": "geo-downloader",
       "label": "GeoD",
       "color": "#66f5cc",
-      "stars": 483,
+      "stars": 485,
       "forks": 81,
-      "downloads": 13299
+      "downloads": 13357
     },
     {
       "name": "cesium-mcp",
       "label": "Cesium MCP",
       "color": "#8eafff",
-      "stars": 156,
+      "stars": 157,
       "forks": 29,
       "downloads": 6
     },
@@ -36,7 +36,7 @@
       "color": "#c49bff",
       "stars": 67,
       "forks": 6,
-      "downloads": 93
+      "downloads": 99
     },
     {
       "name": "codex-launch-deck",
@@ -44,7 +44,7 @@
       "color": "#fb8dc8",
       "stars": 15,
       "forks": 1,
-      "downloads": 709
+      "downloads": 710
     },
     {
       "name": "geod-agent",
@@ -1738,6 +1738,10 @@
           },
           {
             "date": "2026-12-23",
+            "contributionCount": 0
+          },
+          {
+            "date": "2026-12-24",
             "contributionCount": 0
           }
         ]
