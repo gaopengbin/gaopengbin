@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "repo_count": 42,
-  "stars": 870,
-  "forks": 175,
+  "stars": 871,
+  "forks": 176,
   "followers": 54,
-  "downloads": 14397,
+  "downloads": 14491,
   "products": [
     {
       "name": "geo-downloader",
       "label": "GeoD",
       "color": "#66f5cc",
       "stars": 486,
-      "forks": 81,
-      "downloads": 13406
+      "forks": 82,
+      "downloads": 13499
     },
     {
       "name": "cesium-mcp",
@@ -26,7 +26,7 @@
       "name": "wechat-dialog-generator",
       "label": "WeChat Toolbox",
       "color": "#ffb879",
-      "stars": 103,
+      "stars": 104,
       "forks": 35,
       "downloads": 0
     },
@@ -36,7 +36,7 @@
       "color": "#c49bff",
       "stars": 67,
       "forks": 6,
-      "downloads": 99
+      "downloads": 100
     },
     {
       "name": "codex-launch-deck",
@@ -1746,6 +1746,10 @@
           },
           {
             "date": "2026-12-25",
+            "contributionCount": 0
+          },
+          {
+            "date": "2026-12-26",
             "contributionCount": 0
           }
         ]
