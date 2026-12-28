@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-28",
   "repo_count": 42,
-  "stars": 871,
-  "forks": 176,
-  "followers": 54,
-  "downloads": 14491,
+  "stars": 943,
+  "forks": 184,
+  "followers": 55,
+  "downloads": 14680,
   "products": [
     {
       "name": "geo-downloader",
       "label": "GeoD",
       "color": "#66f5cc",
-      "stars": 486,
-      "forks": 82,
-      "downloads": 13499
+      "stars": 554,
+      "forks": 89,
+      "downloads": 13673
     },
     {
       "name": "cesium-mcp",
@@ -26,8 +26,8 @@
       "name": "wechat-dialog-generator",
       "label": "WeChat Toolbox",
       "color": "#ffb879",
-      "stars": 104,
-      "forks": 35,
+      "stars": 108,
+      "forks": 36,
       "downloads": 0
     },
     {
@@ -36,7 +36,7 @@
       "color": "#c49bff",
       "stars": 67,
       "forks": 6,
-      "downloads": 100
+      "downloads": 101
     },
     {
       "name": "codex-launch-deck",
@@ -44,7 +44,7 @@
       "color": "#fb8dc8",
       "stars": 15,
       "forks": 1,
-      "downloads": 716
+      "downloads": 720
     },
     {
       "name": "geod-agent",
@@ -52,44 +52,12 @@
       "color": "#8ae4ff",
       "stars": 12,
       "forks": 2,
-      "downloads": 170
+      "downloads": 180
     }
   ],
   "calendar": {
-    "totalContributions": 1412,
+    "totalContributions": 1419,
     "weeks": [
-      {
-        "contributionDays": [
-          {
-            "date": "2025-12-21",
-            "contributionCount": 0
-          },
-          {
-            "date": "2025-12-22",
-            "contributionCount": 0
-          },
-          {
-            "date": "2025-12-23",
-            "contributionCount": 3
-          },
-          {
-            "date": "2025-12-24",
-            "contributionCount": 0
-          },
-          {
-            "date": "2025-12-25",
-            "contributionCount": 0
-          },
-          {
-            "date": "2025-12-26",
-            "contributionCount": 0
-          },
-          {
-            "date": "2025-12-27",
-            "contributionCount": 0
-          }
-        ]
-      },
       {
         "contributionDays": [
           {
@@ -1170,7 +1138,7 @@
           },
           {
             "date": "2026-08-21",
-            "contributionCount": 1
+            "contributionCount": 2
           },
           {
             "date": "2026-08-22",
@@ -1186,7 +1154,7 @@
           },
           {
             "date": "2026-08-24",
-            "contributionCount": 0
+            "contributionCount": 1
           },
           {
             "date": "2026-08-25",
@@ -1750,6 +1718,18 @@
           },
           {
             "date": "2026-12-26",
+            "contributionCount": 1
+          }
+        ]
+      },
+      {
+        "contributionDays": [
+          {
+            "date": "2026-12-27",
+            "contributionCount": 7
+          },
+          {
+            "date": "2026-12-28",
             "contributionCount": 0
           }
         ]
